@@ -1,5 +1,5 @@
 MetaFileClass {
- Name "{4CB21CA9E0E8F785}Assets/Weapons/Rifles/AKS74U/Data/hc3_AKS74U_Handguard_Pink.emat"
+ Name "{4CB21CA9E0E8F785}worlds/HelloCam3/Assets/Weapons/Rifles/AKS74U/Data/hc3_AKS74U_Handguard_Pink.emat"
  Configurations {
   EMATResourceClass PC {
   }
@@ -12,6 +12,8 @@ MetaFileClass {
   EMATResourceClass PS5 : PC {
   }
   EMATResourceClass HEADLESS : PC {
+  }
+  EMATResourceClass Xbox : PC {
   }
  }
 }

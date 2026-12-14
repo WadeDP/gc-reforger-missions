@@ -1,5 +1,5 @@
 MetaFileClass {
- Name "{4A9EF4A8F2D96939}Assets/Vehicles/Wheeled/S105/Data/hc3_S105Body_mat_pink.emat"
+ Name "{4A9EF4A8F2D96939}worlds/HelloCam3/Assets/Vehicles/Wheeled/S105/Data/hc3_S105Body_mat_pink.emat"
  Configurations {
   EMATResourceClass PC {
   }

@@ -1,5 +1,5 @@
 MetaFileClass {
- Name "{DC2EE8C636012351}Assets/Weapons/Magazines/AK74/Data/hc3_Magazine_30rnd_AK74_Pink.emat"
+ Name "{DC2EE8C636012351}worlds/HelloCam3/Assets/Weapons/Magazines/AK74/Data/hc3_Magazine_30rnd_AK74_Pink.emat"
  Configurations {
   EMATResourceClass PC {
   }
@@ -12,6 +12,8 @@ MetaFileClass {
   EMATResourceClass PS5 : PC {
   }
   EMATResourceClass HEADLESS : PC {
+  }
+  EMATResourceClass Xbox : PC {
   }
  }
 }

@@ -1,5 +1,5 @@
 MetaFileClass {
- Name "{AB208024546D70F3}Assets/Terrain/Erosion/ErodedEmbankment_01/Data/invisible_A.edds"
+ Name "{AB208024546D70F3}worlds/Blue/Bangalorious/Data/invisible_A.edds"
  Configurations {
   PNGResourceClass PC : "{6B149ECE3A72EF45}Configs/System/ResourceTypes/PC/TextureOneChannel.conf" {
   }

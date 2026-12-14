@@ -1,5 +1,5 @@
 MetaFileClass {
- Name "{2A2CFC5D135E8F30}Assets/Weapons/Rifles/AK74/Data/hc3_AK74_Handguard_Pink_512_BCR.edds"
+ Name "{2A2CFC5D135E8F30}worlds/HelloCam3/Assets/Weapons/Rifles/AK74/Data/hc3_AK74_Handguard_Pink_512_BCR.edds"
  Configurations {
   TIFFResourceClass PC : "{EAB5DE3219F9CBA8}Configs/System/ResourceTypes/PC/TextureColorMap.conf" {
    FormatCompress Best
@@ -18,6 +18,8 @@ MetaFileClass {
   }
   TIFFResourceClass HEADLESS : "{BEAF5CD0C438676E}Configs/System/ResourceTypes/HEADLESS/TextureColorMap.conf" {
    FormatCompress Best
+  }
+  TIFFResourceClass Xbox : PC {
   }
  }
 }

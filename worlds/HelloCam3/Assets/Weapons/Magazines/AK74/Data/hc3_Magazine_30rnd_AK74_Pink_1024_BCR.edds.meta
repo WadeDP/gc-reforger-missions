@@ -1,5 +1,5 @@
 MetaFileClass {
- Name "{0B29DE73F050F31A}Assets/Weapons/Magazines/AK74/Data/hc3_Magazine_30rnd_AK74_Pink_1024_BCR.edds"
+ Name "{0B29DE73F050F31A}worlds/HelloCam3/Assets/Weapons/Magazines/AK74/Data/hc3_Magazine_30rnd_AK74_Pink_1024_BCR.edds"
  Configurations {
   TIFFResourceClass PC : "{EAB5DE3219F9CBA8}Configs/System/ResourceTypes/PC/TextureColorMap.conf" {
    FormatCompress Best
@@ -18,6 +18,8 @@ MetaFileClass {
   }
   TIFFResourceClass HEADLESS : "{BEAF5CD0C438676E}Configs/System/ResourceTypes/HEADLESS/TextureColorMap.conf" {
    FormatCompress Best
+  }
+  TIFFResourceClass Xbox : PC {
   }
  }
 }

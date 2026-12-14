@@ -1,5 +1,5 @@
 MetaFileClass {
- Name "{19E313FD5B2A8456}Assets/Weapons/Rifles/AK74/Data/hc3_AK74_Grip_Pink.emat"
+ Name "{19E313FD5B2A8456}worlds/HelloCam3/Assets/Weapons/Rifles/AK74/Data/hc3_AK74_Grip_Pink.emat"
  Configurations {
   EMATResourceClass PC {
   }
@@ -12,6 +12,8 @@ MetaFileClass {
   EMATResourceClass PS5 : PC {
   }
   EMATResourceClass HEADLESS : PC {
+  }
+  EMATResourceClass Xbox : PC {
   }
  }
 }
